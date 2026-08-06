@@ -6,8 +6,8 @@
 
 ## Key files / entry points
 - scripts/capslock-delay-override.sh applies the hidutil property change that adjusts the Caps Lock delay behavior.
-- scripts/install.sh installs the script and the LaunchAgent plist into the user’s macOS LaunchAgents directory.
-- macos/com.user.capslockdelayoverride.plist defines the LaunchAgent that runs the override automatically.
+- scripts/install.sh installs the script and the LaunchAgent plist into the user's macOS LaunchAgents directory.
+- macos/com.user.capslockdelayoverride.plist defines the LaunchAgent template that runs the override automatically.
 
 ## OS- and dependency-sensitive commands
 - This project targets macOS and depends on launchctl and hidutil.
@@ -47,4 +47,4 @@ This repository contains a macOS-focused Caps Lock delay override utility built 
 
 ## Documentation Updates
 - Keep any documentation aligned with the actual macOS install and override workflow.
-- Preserve the repository’s focus on the Caps Lock delay override feature rather than unrelated shell profile behavior.
+- Preserve the repository's focus on the Caps Lock delay override feature rather than unrelated shell profile behavior.

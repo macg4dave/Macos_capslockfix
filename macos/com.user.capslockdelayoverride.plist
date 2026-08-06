@@ -7,7 +7,7 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>/usr/local/bin/capslock-delay-override.sh</string>
+    <string>__CAPSLOCK_DELAY_SCRIPT__</string>
   </array>
   <key>RunAtLoad</key>
   <true/>
